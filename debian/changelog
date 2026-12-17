@@ -1,3 +1,12 @@
+shadow (1:4.16.0-7deepin5) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-150246 (unknown) - lib/:
+    process_{prefix,root}_flag(): Use getopt_long(3) for parsing options
+    Upstream: https://github.com/shadow-
+    maint/shadow/commit/607378158796ad6533ff2577a90c55d9c9f4eb08
+
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 17 Dec 2026 09:42:41 +0800
+
 shadow (1:4.16.0-7deepin4) unstable; urgency=medium
 
   * fix(cve): CVE-2026-135901 (unknown) - lib/idmapping.c,
