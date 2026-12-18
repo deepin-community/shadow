@@ -2,10 +2,23 @@ shadow (1:4.16.0-7deepin5) unstable; urgency=medium
 
   * fix(cve): CVE-2026-150246 (unknown) - lib/:
     process_{prefix,root}_flag(): Use getopt_long(3) for parsing options
-    Upstream: https://github.com/shadow-
-    maint/shadow/commit/607378158796ad6533ff2577a90c55d9c9f4eb08
+    Backported 4.16.x commits:
+    ac7b0bed60c029ef34669910caad68db2fa744a9 (getopt_long fix),
+    e252c7d1bf6ac2e1cff05ac7276f9c4225a9bee6 (optind=1 reset),
+    8a9f68bd9aefb442ad29f43f51cbe1b7748496f7,
+    5fde2fdb6309b12df66afb49239ce65ddae104fa,
+    6acb825eedba1f61c2a33e54db697c32c067e343,
+    f7b2224fc659b4769cf42cd7d1b12ce7046527a4,
+    2415030407d81f7a106bc58facfc7002c4b4d054,
+    463ccb13b137aade64f5eba6845d8b436311518f,
+    2650c9cc1da78ceca9c19370e86970478c74600e,
+    f5c7c8bcd9d676a11fce5fe91e1c656ceca2cbf6,
+    b9d7768272da66a40d594731e3e2fe8d4981092c.
+    Trimmed: unrelated 4.16.1 changes (groupmems -R removal, gpasswd
+    -g removal, chpasswd get_salt() order, configure.ac version bump)
+    are not included.
 
- -- deepin-ci-robot <packages@deepin.org>  Thu, 17 Dec 2026 09:42:41 +0800
+ -- deepin-ci-robot <packages@deepin.org>  Fri, 18 Dec 2026 10:00:00 +0800
 
 shadow (1:4.16.0-7deepin4) unstable; urgency=medium
 
